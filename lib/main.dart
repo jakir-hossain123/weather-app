@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:my_app/style_extention.dart';
+import 'package:my_app/Mental%20Helth%20UI/Home_page.dart';
+
 void main(){
   runApp(MyApp());
 
@@ -9,9 +10,10 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-  return MaterialApp(
-  debugShowCheckedModeBanner: false,
-    home: weatherPage(),
+
+    return const MaterialApp(
+   debugShowCheckedModeBanner: false,
+      home: HomePage(),
 );
   }
 
